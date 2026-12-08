@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Datasets, checkpoints and run outputs (never commit these)
+data/
+pretrained/
+work_dirs/
+runs/
+*.pth
+*.pkl
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/

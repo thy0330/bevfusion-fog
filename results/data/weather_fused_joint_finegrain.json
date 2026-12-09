@@ -1,0 +1,42 @@
+[
+  {
+    "tag": "fusedboth_vis_finegrain_60m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 60.0,
+    "apply_to": "both",
+    "mAP": 0.3201755502680756,
+    "NDS": 0.4184910759975516
+  },
+  {
+    "tag": "fusedboth_vis_finegrain_70m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 70.0,
+    "apply_to": "both",
+    "mAP": 0.33027115324850165,
+    "NDS": 0.42658531494685104
+  },
+  {
+    "tag": "fusedboth_vis_finegrain_80m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 80.0,
+    "apply_to": "both",
+    "mAP": 0.3512419701195739,
+    "NDS": 0.44130354538334754
+  },
+  {
+    "tag": "fusedboth_vis_finegrain_90m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 90.0,
+    "apply_to": "both",
+    "mAP": 0.3745617551430545,
+    "NDS": 0.4564437959889439
+  }
+]

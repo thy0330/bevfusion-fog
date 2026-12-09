@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "probe_vis_clear_10000m",
+    "visibility": 10000.0,
+    "rain_rate": 0.0,
+    "n_samples": 81,
+    "camera_branch": {
+      "mean_abs": 0.08295280550733025,
+      "std": 0.26554964795524694,
+      "l2_per_elem": 0.2786036361882716,
+      "max_abs": 120.56211419753086
+    },
+    "lidar_branch": {
+      "mean_abs": 0.020119561089409724,
+      "std": 0.13631486304012347,
+      "l2_per_elem": 0.13780155888310186,
+      "max_abs": 9.592496141975309
+    }
+  },
+  {
+    "tag": "probe_vis_fog_500m",
+    "visibility": 500.0,
+    "rain_rate": 0.0,
+    "n_samples": 81,
+    "camera_branch": {
+      "mean_abs": 0.08277949580439815,
+      "std": 0.2849392361111111,
+      "l2_per_elem": 0.29716736593364196,
+      "max_abs": 132.52314814814815
+    },
+    "lidar_branch": {
+      "mean_abs": 0.021432758849344136,
+      "std": 0.13447099850501543,
+      "l2_per_elem": 0.1361769687982253,
+      "max_abs": 9.068335262345679
+    }
+  },
+  {
+    "tag": "probe_vis_dense_fog_boundary_CWA_200m",
+    "visibility": 200.0,
+    "rain_rate": 0.0,
+    "n_samples": 81,
+    "camera_branch": {
+      "mean_abs": 0.08026424455054013,
+      "std": 0.26187548225308643,
+      "l2_per_elem": 0.27460545669367287,
+      "max_abs": 124.98842592592592
+    },
+    "lidar_branch": {
+      "mean_abs": 0.02088909384645062,
+      "std": 0.13076744550540123,
+      "l2_per_elem": 0.13243573977623457,
+      "max_abs": 8.640094521604938
+    }
+  },
+  {
+    "tag": "probe_vis_dense_fog_100m",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "n_samples": 81,
+    "camera_branch": {
+      "mean_abs": 0.07459098910108025,
+      "std": 0.13055872034143517,
+      "l2_per_elem": 0.15193308135609568,
+      "max_abs": 54.18272569444444
+    },
+    "lidar_branch": {
+      "mean_abs": 0.019098164122781636,
+      "std": 0.12388554325810185,
+      "l2_per_elem": 0.12536319685570987,
+      "max_abs": 8.06785300925926
+    }
+  },
+  {
+    "tag": "probe_vis_ext_dense_fog_50m",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "n_samples": 81,
+    "camera_branch": {
+      "mean_abs": 0.06999376085069445,
+      "std": 0.06675889756944445,
+      "l2_per_elem": 0.0967309268904321,
+      "max_abs": 3.01538387345679
+    },
+    "lidar_branch": {
+      "mean_abs": 0.016302038122106483,
+      "std": 0.11289394048996913,
+      "l2_per_elem": 0.11406717182677469,
+      "max_abs": 7.736159336419753
+    }
+  }
+]

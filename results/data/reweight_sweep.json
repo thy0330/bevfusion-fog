@@ -1,0 +1,110 @@
+[
+  {
+    "tag": "reweight_vis100m_cw1.0",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 1.0,
+    "lidar_weight": 1.0,
+    "mAP": 0.4017424579052678,
+    "NDS": 0.47249229490783573
+  },
+  {
+    "tag": "reweight_vis100m_cw0.75",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.75,
+    "lidar_weight": 1.0,
+    "mAP": 0.4031390700604095,
+    "NDS": 0.47019799451941074
+  },
+  {
+    "tag": "reweight_vis100m_cw0.5",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.5,
+    "lidar_weight": 1.0,
+    "mAP": 0.40201977452337206,
+    "NDS": 0.4684074583973933
+  },
+  {
+    "tag": "reweight_vis100m_cw0.25",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.25,
+    "lidar_weight": 1.0,
+    "mAP": 0.3821934650885656,
+    "NDS": 0.4611078157870345
+  },
+  {
+    "tag": "reweight_vis100m_cw0.1",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.1,
+    "lidar_weight": 1.0,
+    "mAP": 0.3636858020709764,
+    "NDS": 0.45161467870887845
+  },
+  {
+    "tag": "reweight_vis100m_cw0.0",
+    "visibility": 100.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.0,
+    "lidar_weight": 1.0,
+    "mAP": 0.3448543990040497,
+    "NDS": 0.4450642571964236
+  },
+  {
+    "tag": "reweight_vis50m_cw1.0",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 1.0,
+    "lidar_weight": 1.0,
+    "mAP": 0.2931302074393863,
+    "NDS": 0.4034201121035575
+  },
+  {
+    "tag": "reweight_vis50m_cw0.75",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.75,
+    "lidar_weight": 1.0,
+    "mAP": 0.2975123556436457,
+    "NDS": 0.4086787163739366
+  },
+  {
+    "tag": "reweight_vis50m_cw0.5",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.5,
+    "lidar_weight": 1.0,
+    "mAP": 0.306408606396802,
+    "NDS": 0.4073670024102715
+  },
+  {
+    "tag": "reweight_vis50m_cw0.25",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.25,
+    "lidar_weight": 1.0,
+    "mAP": 0.2946569637631864,
+    "NDS": 0.4156379668254601
+  },
+  {
+    "tag": "reweight_vis50m_cw0.1",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.1,
+    "lidar_weight": 1.0,
+    "mAP": 0.2831291467353393,
+    "NDS": 0.40948354123497294
+  },
+  {
+    "tag": "reweight_vis50m_cw0.0",
+    "visibility": 50.0,
+    "rain_rate": 0.0,
+    "camera_weight": 0.0,
+    "lidar_weight": 1.0,
+    "mAP": 0.298024235728627,
+    "NDS": 0.4160958975386645
+  }
+]

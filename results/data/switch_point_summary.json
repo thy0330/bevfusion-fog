@@ -1,0 +1,92 @@
+{
+  "rain_axis": [
+    {
+      "rain_rate": 0.0,
+      "fused_mAP": 0.5822233921401824,
+      "best_single_mAP": 0.5418705066490734,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 5.0,
+      "fused_mAP": 0.5744132656726367,
+      "best_single_mAP": 0.535177410906044,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 15.0,
+      "fused_mAP": 0.5721742644477305,
+      "best_single_mAP": 0.5469425081286591,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 40.0,
+      "fused_mAP": 0.5698670136025694,
+      "best_single_mAP": 0.5417484369955091,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 60.0,
+      "fused_mAP": 0.5640256711479068,
+      "best_single_mAP": 0.5364393269497806,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 90.0,
+      "fused_mAP": 0.5557740513804917,
+      "best_single_mAP": 0.5406177881273853,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "rain_rate": 130.0,
+      "fused_mAP": 0.557847630328789,
+      "best_single_mAP": 0.5360252821657998,
+      "best_single_modality": "LiDAR"
+    }
+  ],
+  "visibility_axis": [
+    {
+      "visibility_m": 50.0,
+      "fused_mAP": 0.27925107191106335,
+      "best_single_mAP": 0.3070666294848946,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 100.0,
+      "fused_mAP": 0.4060940309161586,
+      "best_single_mAP": 0.36267691279115705,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 200.0,
+      "fused_mAP": 0.4899118113908066,
+      "best_single_mAP": 0.41525741936074495,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 500.0,
+      "fused_mAP": 0.5669972823645559,
+      "best_single_mAP": 0.48796731826852363,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 1000.0,
+      "fused_mAP": 0.5732588082949709,
+      "best_single_mAP": 0.5240451941194882,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 3000.0,
+      "fused_mAP": 0.5793486795287252,
+      "best_single_mAP": 0.541478521344356,
+      "best_single_modality": "LiDAR"
+    },
+    {
+      "visibility_m": 10000.0,
+      "fused_mAP": 0.5802809463724021,
+      "best_single_mAP": 0.5449279309546171,
+      "best_single_modality": "LiDAR"
+    }
+  ],
+  "rain_switch_threshold_mmhr": null,
+  "visibility_switch_threshold_m": 69.524436854958
+}

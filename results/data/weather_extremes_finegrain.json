@@ -1,0 +1,82 @@
+[
+  {
+    "tag": "vis_L_finegrain_60m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 60.0,
+    "apply_to": "lidar",
+    "mAP": 0.31967273051230805,
+    "NDS": 0.42222054162495015
+  },
+  {
+    "tag": "vis_C_finegrain_60m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 60.0,
+    "apply_to": "camera",
+    "mAP": 0.046091393886044114,
+    "NDS": 0.11924994984925016
+  },
+  {
+    "tag": "vis_L_finegrain_70m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 70.0,
+    "apply_to": "lidar",
+    "mAP": 0.33531552541163134,
+    "NDS": 0.4321301978659742
+  },
+  {
+    "tag": "vis_C_finegrain_70m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 70.0,
+    "apply_to": "camera",
+    "mAP": 0.08307860654427038,
+    "NDS": 0.15600571577568778
+  },
+  {
+    "tag": "vis_L_finegrain_80m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 80.0,
+    "apply_to": "lidar",
+    "mAP": 0.35209792234793685,
+    "NDS": 0.4474131248855865
+  },
+  {
+    "tag": "vis_C_finegrain_80m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 80.0,
+    "apply_to": "camera",
+    "mAP": 0.11711805381675466,
+    "NDS": 0.20420215754606302
+  },
+  {
+    "tag": "vis_L_finegrain_90m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 90.0,
+    "apply_to": "lidar",
+    "mAP": 0.34546956388536953,
+    "NDS": 0.4414810839361765
+  },
+  {
+    "tag": "vis_C_finegrain_90m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 90.0,
+    "apply_to": "camera",
+    "mAP": 0.14049299627339745,
+    "NDS": 0.2096441209095561
+  }
+]

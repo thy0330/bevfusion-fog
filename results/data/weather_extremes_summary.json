@@ -1,0 +1,19 @@
+{
+  "L_clean_standalone_mAP": 0.5418705066490734,
+  "C_clean_standalone_mAP": 0.334921986244745,
+  "fused_clean_mAP": 0.5803155236644114,
+  "camera_collapse_rain_mmhr": 176.65087435664924,
+  "camera_collapse_rain_note": "extrapolated (beyond tested range)",
+  "lidar_collapse_rain_mmhr": 2438.892191397358,
+  "lidar_collapse_rain_note": "extrapolated (beyond tested range)",
+  "camera_collapse_visibility_m": 101.38142802905296,
+  "camera_collapse_visibility_note": "interpolated",
+  "lidar_collapse_visibility_m": 37.73976933034127,
+  "lidar_collapse_visibility_note": "extrapolated (beyond tested range)",
+  "fused_quadrant_points": {
+    "LC_good_clean": 0.5803155236644114,
+    "L_good_C_bad_camera_fog100m": 0.5430959787774833,
+    "L_bad_C_good_lidar_fog50m": 0.44243320361687966,
+    "LC_bad_joint_extreme": 0.26493523519783035
+  }
+}

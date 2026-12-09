@@ -1,0 +1,322 @@
+[
+  {
+    "tag": "rain_L_clean_0mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5418705066490734,
+    "NDS": 0.5665223117522007
+  },
+  {
+    "tag": "rain_C_clean_0mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.334921986244745,
+    "NDS": 0.3828529086998871
+  },
+  {
+    "tag": "rain_L_light_5mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 5.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.535177410906044,
+    "NDS": 0.5634982651389968
+  },
+  {
+    "tag": "rain_C_light_5mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 5.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.33333330183561316,
+    "NDS": 0.38094414898601836
+  },
+  {
+    "tag": "rain_L_moderate_15mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 15.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5469425081286591,
+    "NDS": 0.5684196446156206
+  },
+  {
+    "tag": "rain_C_moderate_15mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 15.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.31042015180207416,
+    "NDS": 0.3624482065018928
+  },
+  {
+    "tag": "rain_L_heavy_CWA大雨_40mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 40.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5417484369955091,
+    "NDS": 0.5625792066320062
+  },
+  {
+    "tag": "rain_C_heavy_CWA大雨_40mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 40.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.273341086652354,
+    "NDS": 0.3215516985371281
+  },
+  {
+    "tag": "rain_L_torrential_CWA豪雨_60mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 60.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5364393269497806,
+    "NDS": 0.5635766467799297
+  },
+  {
+    "tag": "rain_C_torrential_CWA豪雨_60mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 60.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.25832071662439654,
+    "NDS": 0.3018229857766728
+  },
+  {
+    "tag": "rain_L_extreme_torrential_CWA大豪雨_90mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 90.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5406177881273853,
+    "NDS": 0.5633665908141415
+  },
+  {
+    "tag": "rain_C_extreme_torrential_CWA大豪雨_90mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 90.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.22206249453029275,
+    "NDS": 0.26685497048096374
+  },
+  {
+    "tag": "rain_L_super_torrential_CWA超大豪雨_130mmhr",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 130.0,
+    "visibility": null,
+    "apply_to": "lidar",
+    "mAP": 0.5360252821657998,
+    "NDS": 0.5624983104226021
+  },
+  {
+    "tag": "rain_C_super_torrential_CWA超大豪雨_130mmhr",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 130.0,
+    "visibility": null,
+    "apply_to": "camera",
+    "mAP": 0.19685720869177525,
+    "NDS": 0.21508131663206384
+  },
+  {
+    "tag": "vis_L_clear_10000m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 10000.0,
+    "apply_to": "lidar",
+    "mAP": 0.5449279309546171,
+    "NDS": 0.5682159797985799
+  },
+  {
+    "tag": "vis_C_clear_10000m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 10000.0,
+    "apply_to": "camera",
+    "mAP": 0.3343215133467272,
+    "NDS": 0.3820579104086586
+  },
+  {
+    "tag": "vis_L_mist_輕霧靄_3000m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 3000.0,
+    "apply_to": "lidar",
+    "mAP": 0.541478521344356,
+    "NDS": 0.5665255561142377
+  },
+  {
+    "tag": "vis_C_mist_輕霧靄_3000m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 3000.0,
+    "apply_to": "camera",
+    "mAP": 0.33147568124879256,
+    "NDS": 0.38181615680322706
+  },
+  {
+    "tag": "vis_L_mist_boundary_1000m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 1000.0,
+    "apply_to": "lidar",
+    "mAP": 0.5240451941194882,
+    "NDS": 0.5522802043504355
+  },
+  {
+    "tag": "vis_C_mist_boundary_1000m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 1000.0,
+    "apply_to": "camera",
+    "mAP": 0.3206403795548798,
+    "NDS": 0.37309107518105644
+  },
+  {
+    "tag": "vis_L_fog_一般霧_500m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 500.0,
+    "apply_to": "lidar",
+    "mAP": 0.48796731826852363,
+    "NDS": 0.5302629552621001
+  },
+  {
+    "tag": "vis_C_fog_一般霧_500m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 500.0,
+    "apply_to": "camera",
+    "mAP": 0.302746259035615,
+    "NDS": 0.36235644384251026
+  },
+  {
+    "tag": "vis_L_dense_fog_boundary_CWA濃霧_200m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 200.0,
+    "apply_to": "lidar",
+    "mAP": 0.41525741936074495,
+    "NDS": 0.48575081030762657
+  },
+  {
+    "tag": "vis_C_dense_fog_boundary_CWA濃霧_200m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 200.0,
+    "apply_to": "camera",
+    "mAP": 0.2502051604731701,
+    "NDS": 0.3281350049112774
+  },
+  {
+    "tag": "vis_L_dense_fog_severe_100m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 100.0,
+    "apply_to": "lidar",
+    "mAP": 0.36267691279115705,
+    "NDS": 0.45037952491149713
+  },
+  {
+    "tag": "vis_C_dense_fog_severe_100m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 100.0,
+    "apply_to": "camera",
+    "mAP": 0.16514286764692526,
+    "NDS": 0.2227174076576194
+  },
+  {
+    "tag": "vis_L_dense_fog_extreme_50m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/lidar/voxelnet_0p075.yaml",
+    "checkpoint": "pretrained/lidar-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 50.0,
+    "apply_to": "lidar",
+    "mAP": 0.3070666294848946,
+    "NDS": 0.41440577981050825
+  },
+  {
+    "tag": "vis_C_dense_fog_extreme_50m",
+    "config": "configs/nuscenes/det/centerhead/lssfpn/camera/256x704/swint/default.yaml",
+    "checkpoint": "pretrained/camera-only-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 50.0,
+    "apply_to": "camera",
+    "mAP": 0.025997973273985547,
+    "NDS": 0.05160836206418294
+  },
+  {
+    "tag": "fused_clean",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 10000.0,
+    "apply_to": "both",
+    "mAP": 0.5803155236644114,
+    "NDS": 0.5820120636160608
+  },
+  {
+    "tag": "fused_joint_extreme_超大豪雨+濃霧",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 130.0,
+    "visibility": 50.0,
+    "apply_to": "both",
+    "mAP": 0.26493523519783035,
+    "NDS": 0.3934372486753589
+  },
+  {
+    "tag": "fused_Lbad_Cgood_lidar遮蔽_vis50m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 50.0,
+    "apply_to": "lidar",
+    "mAP": 0.44243320361687966,
+    "NDS": 0.492271920481745
+  },
+  {
+    "tag": "fused_Lgood_Cbad_camera濃霧_vis100m",
+    "config": "configs/nuscenes/det/transfusion/secfpn/camera+lidar/swint_v0p075/convfuser.yaml",
+    "checkpoint": "pretrained/bevfusion-det.pth",
+    "rain_rate": 0.0,
+    "visibility": 100.0,
+    "apply_to": "camera",
+    "mAP": 0.5430959787774833,
+    "NDS": 0.5632888038828238
+  }
+]
